@@ -1,0 +1,87 @@
+1. Create a class Student with private properties name and age. Use a constructor to initialize them and a public method displayDetails() to display the student information.
+
+2. Create a class BankAccount with a private property balance. Add methods deposit(amount) and withdraw(amount) to update the balance. Display the final balance.
+
+3. Create a class Employee with private properties name and salary. Create public methods to set and get the employee's salary.
+
+4. Create a class Mobile with a private property price. Create a method setPrice() to update the price and getPrice() to return the price.
+
+5. Create a class Rectangle with private properties length and width. Add methods to set the dimensions and calculate the area.
+
+6. Create a class PasswordManager with a private property password. Add a method checkPassword(input) that checks whether the entered password matches the stored password.
+
+7. Create a class Product with a private property stock. Add methods addStock(quantity) and sellProduct(quantity). Do not allow the stock to become negative.
+
+8. Create a class Person with a private property age. Add a method setAge(age) that only accepts ages between 1 and 100 and a method getAge() to return the age.
+
+
+
+9. Create a parent class Animal with a property name and a method eat(). Create a child class Dog that inherits from Animal and has an additional method bark().
+
+10. Create a parent class Person with properties name and age. Create a child class Student that adds a property studentId.
+
+11. Create a parent class Vehicle with properties brand and speed. Create a child class Car with an additional property numberOfDoors.
+
+12. Create a parent class Employee with properties name and salary. Create a child class Manager with an additional property department.
+
+13. Create a parent class Shape with a method display(). Create child classes Circle and Square that inherit from Shape.
+
+14. Create a parent class Device with a method turnOn(). Create child classes Laptop and Mobile that inherit from Device.
+
+15. Create a parent class Account with a property accountHolder. Create child classes SavingsAccount and CurrentAccount, each with their own additional property.
+
+16. Create a parent class Food with properties name and price. Create a child class Pizza with an additional property size. Use super() to initialize the parent properties.
+
+
+
+17. Create a parent class Animal with a method makeSound(). Create child classes Dog and Cat that override the method with different sounds.
+
+18. Create a parent class Shape with a method calculateArea(). Create child classes Circle and Rectangle that implement their own area calculation.
+
+19. Create a parent class Vehicle with a method move(). Create child classes Car, Bike, and Airplane that override the method.
+
+20. Create a parent class Employee with a method calculateSalary(). Create child classes FullTimeEmployee and PartTimeEmployee that calculate salaries differently.
+
+21. Create a parent class Payment with a method pay(). Create child classes CashPayment, CardPayment, and OnlinePayment that override the method.
+
+22. Create a parent class Notification with a method send(). Create child classes EmailNotification and SMSNotification that implement different sending messages.
+
+23. Create a class Printer with a method print(). Create child classes ColorPrinter and BlackAndWhitePrinter that override the method.
+
+24. Create a parent class Instrument with a method play(). Create child classes Guitar, Piano, and Drum that override the method.
+
+
+
+25. Create an abstract class Shape with an abstract method calculateArea(). Create a child class Circle that implements the method.
+
+26. Create an abstract class Animal with an abstract method makeSound(). Create child classes Dog and Cat with their own implementations.
+
+27. Create an abstract class Vehicle with an abstract method start() and a normal method stop(). Create a child class Car.
+
+28. Create an abstract class Employee with an abstract method calculateSalary(). Create child classes FullTimeEmployee and PartTimeEmployee.
+
+29. Create an abstract class Payment with an abstract method processPayment(amount). Create child classes CashPayment and CardPayment.
+
+30. Create an abstract class Appliance with an abstract method operate() and a normal method turnOff(). Create child classes Fan and WashingMachine.
+
+31. Create an abstract class Account with an abstract method calculateInterest(). Create child classes SavingsAccount and FixedDepositAccount with different interest calculations.
+
+32. Create an abstract class Game with an abstract method start(). Create child classes FootballGame and CricketGame that implement the method.
+
+
+
+33. Create an interface StudentDetails with properties name, age, and address. Create an object that follows the interface.
+
+34. Create an interface EmployeeDetails with properties id, name, and salary. Create a class Employee that implements the interface.
+
+35. Create an interface Vehicle with properties brand and speed and a method start(). Create a class Car that implements the interface.
+
+36. Create an interface Shape with a method calculateArea(). Create a class Rectangle that implements the interface.
+
+37. Create an interface Payment with a method pay(amount: number). Create classes CashPayment and CardPayment that implement the interface.
+
+38. Create an interface Animal with a method makeSound(). Create classes Dog and Cat that implement the interface.
+
+39. Create an interface User with properties username and email and a method displayDetails(). Create a class Admin that implements the interface and adds an extra property role.
+
+40. Create an interface Device with properties brand and model and a method turnOn(). Create classes Laptop and Mobile that implement the interface.
